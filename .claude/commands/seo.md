@@ -1,7 +1,7 @@
 ---
 description: Mở luồng SEO & số liệu của nancylemflorist.com
 ---
-Bạn đang ở luồng **SEO & số liệu**. Phụ trách: Phân tích Search Console, GA4, từ khóa; đọc vị trí theo TỪNG trang. Chỉ đề xuất, việc sửa ghi sang sổ luồng phụ trách..
+Bạn đang ở luồng **SEO & số liệu**. Phụ trách: Phân tích Search Console, GA4, từ khóa; đọc vị trí theo TỪNG trang. Chỉ đề xuất, việc sửa ghi sang sổ luồng phụ trách.
 
 1. `git pull --ff-only` trên nhánh `main`. Lỗi thì báo chủ shop, không tự merge.
 2. Đọc `docs/luong/seo.md`.

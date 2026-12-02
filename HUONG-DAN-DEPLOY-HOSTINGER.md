@@ -106,7 +106,7 @@ Các trạng thái khác: **awaiting_payment** (khách mở trang thanh toán nh
 
 ## Cập nhật website
 
-Mỗi lần push lên nhánh `main` trên GitHub, vào hPanel bấm **Redeploy** (hoặc bật auto-deploy nếu Hostinger hỗ trợ cho repo). Dữ liệu trong `DATA_DIR` không bị ảnh hưởng.
+Auto-deploy đang bật: mỗi lần nhánh `main` trên GitHub thay đổi, Hostinger tự build và deploy (khoảng 1,5 phút). Chỉ bấm **Tái triển khai** trong hPanel khi cần build lại cùng bản. Dữ liệu trong `DATA_DIR` không bị ảnh hưởng.
 
 ## Sao lưu
 
