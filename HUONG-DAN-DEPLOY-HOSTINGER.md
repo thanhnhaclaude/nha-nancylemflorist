@@ -115,7 +115,7 @@ Tải định kỳ file `orders.json` và `inquiries.json` trong thư mục `DAT
 ## Tự động vá lỗ hổng thư viện
 
 Repo có sẵn:
-- `.github/dependabot.yml`: Dependabot kiểm tra thư viện mỗi ngày và tự mở pull request cập nhật.
+- `.github/dependabot.yml`: Dependabot kiểm tra thư viện mỗi thứ Hai và tự mở pull request cập nhật. Bản vá bảo mật được mở ngay khi có cảnh báo, nếu repo bật "Dependabot security updates".
 - `.github/workflows/ci.yml`: mỗi push/PR (và mỗi ngày) chạy typecheck, build và `npm audit`.
 - `.github/workflows/dependabot-automerge.yml`: PR của Dependabot loại **patch/minor** tự được merge vào `main` khi build và audit đạt. Bản **major** chỉ được gắn bình luận, chờ duyệt tay.
 
